@@ -5,3 +5,4 @@ __pycache__/
 training/model/*.h5
 *.sqlite
 *.db
+internal_docs/
