@@ -1,5 +1,7 @@
 # Stage 4 – Tampering Detection Report
 
+**Author:** Bhanu
+
 **Objective**: Detect image‑level forgeries using classical forensic techniques (Error Level Analysis, noise‑residual extraction) and a lightweight CNN stub. The module outputs visual heatmaps and a confidence score.
 
 ## Methods
